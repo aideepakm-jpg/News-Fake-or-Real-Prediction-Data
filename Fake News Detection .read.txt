@@ -1,0 +1,32 @@
+Fake News Detection Using Natural Language Processing and Machine Learning
+Developed by DEEPAK.M AI Generalist iPEC Solutions Private Limited Bangalore
+
+1. Install Libraries
+pip install pandas scikit-learn matplotlib jupyter
+2. Place Files in Same Folder
+Project Folder
+│
+├── fake_and_real_news.csv
+├── news_fake_or_real.ipynb
+3. Start Jupyter Notebook
+jupyter notebook
+Open:
+news_fake_or_real.ipynb
+4. Run Cells Sequentially
+Import Libraries
+        ↓
+Load Dataset
+        ↓
+Convert Labels
+        ↓
+TF-IDF Vectorization
+        ↓
+Train-Test Split
+        ↓
+Train Logistic Regression
+        ↓
+Evaluate Accuracy
+        ↓
+Confusion Matrix
+        ↓
+Predict New News
